@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <!-- ===== Primary SEO ===== -->
+  <title>Eduoral – Learning Resources, Scholarships &amp; Study Groups</title>
+  <meta name="description"
+    content="Find lecture notes, past papers, books and study guides on Eduoral. Discover scholarships and study groups — organized by institution, program and course.">
+  <meta name="author" content="Eduoral">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://www.eduoral.app/">
+  <meta name="theme-color" content="#121318">
+
+  <!-- ===== Open Graph (Facebook, LinkedIn, WhatsApp…) ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eduoral">
+  <meta property="og:url" content="https://www.eduoral.app/">
+  <meta property="og:title" content="Eduoral – Learning Resources, Scholarships &amp; Study Groups">
+  <meta property="og:description"
+    content="Learning resources, shared. Find study materials, scholarship opportunities, and people to learn with — organized by institution, program, and course.">
+  <meta property="og:locale" content="en_US">
+  <!-- Add a 1200×630 og:image URL here when one is available:
+  <meta property="og:image" content="https://www.eduoral.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Eduoral — learning resources, scholarships and study groups">
+  -->
+
+  <!-- ===== Twitter / X ===== -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Eduoral – Learning Resources, Scholarships &amp; Study Groups">
+  <meta name="twitter:description"
+    content="Find lecture notes, past papers, books and study guides. Discover scholarships and study groups — organized by institution, program and course.">
+
+  <!-- ===== Roboto (Material Design typeface) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- ===== Favicon (inline, self-contained) ===== -->
+  <link rel="icon" type="image/svg+xml" href="eduoral.svg">
+
+  <!-- ===== Structured data: WebSite + Organization + WebApplication + FAQ ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.eduoral.app/#organization",
+        "name": "Eduoral",
+        "url": "https://www.eduoral.app/",
+        "description": "Learning resources, shared. Eduoral is where students find study materials, scholarship opportunities, and study groups."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.eduoral.app/#website",
+        "url": "https://www.eduoral.app/",
+        "name": "Eduoral",
+        "publisher": { "@id": "https://www.eduoral.app/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://www.eduoral.app/#app",
+        "name": "Eduoral",
+        "url": "https://www.eduoral.app/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Find study materials, scholarship opportunities, and study groups — organized by institution, program, and course.",
+        "publisher": { "@id": "https://www.eduoral.app/#organization" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.eduoral.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Eduoral?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Eduoral is a learning-resource sharing platform for students. It brings together study materials, scholarship opportunities, and study groups, and organizes everything by institution, program, and course." }
+          },
+          {
+            "@type": "Question",
+            "name": "What kinds of learning materials can I find on Eduoral?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You can find lecture notes, past papers, books, lab manuals, study guides, and assignments, organized with filters such as degree program, subject, course, university, department, semester, academic year, tag, and uploader." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I find materials for my exact course?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Use the Directory Explorer to browse by institution, program, and course, or search the resource library and narrow the results with advanced filters and sorting (newest first)." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Eduoral help me find scholarships?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Eduoral lists scholarships, fellowships, and funded academic opportunities, searchable by country, degree level, and funding type, with sorting by deadline." }
+          },
+          {
+            "@type": "Question",
+            "name": "What are study groups on Eduoral?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Study groups connect you with people to learn with — learners around the same courses and programs — so you can compare notes, prepare for exams, and keep each other on track." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account to use Eduoral?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You can browse Eduoral without signing in. Creating an account lets you get the most out of the platform — saving materials, joining study groups, and sharing your own resources." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ============ Reset & Material Design 3 dark tokens ============ */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      color-scheme: dark;
+      /* M3 color roles (indigo seed, dark scheme) */
+      --primary: #b6c4ff;
+      /* tone 80 */
+      --on-primary: #17204f;
+      /* tone 20 */
+      --primary-container: #39499b;
+      /* tone 30 */
+      --on-primary-container: #dde1ff;
+      --brand: #4f46e5;
+      /* brand mark tile */
+      --surface: #121318;
+      --surface-low: #1a1b21;
+      --surface-container: #1e1f26;
+      --surface-high: #292a31;
+      --surface-highest: #34353d;
+      --on-surface: #e4e2ec;
+      --on-surface-variant: #c3c5d6;
+      --outline: #9091a3;
+      --outline-variant: #454656;
+      --inverse-surface: #e4e2ec;
+      --inverse-on-surface: #1a1b21;
+      --muted: #9a9cb0;
+      --amber: #ffb870;
+      --teal: #86d5c8;
+      /* M3 elevation */
+      --shadow-1: 0 1px 2px rgba(0, 0, 0, .30), 0 1px 3px 1px rgba(0, 0, 0, .15);
+      --shadow-2: 0 1px 2px rgba(0, 0, 0, .30), 0 2px 6px 2px rgba(0, 0, 0, .15);
+      --shadow-3: 0 4px 8px 3px rgba(0, 0, 0, .15), 0 1px 3px rgba(0, 0, 0, .30);
+      /* M3 shape */
+      --shape-sm: 8px;
+      --shape-md: 12px;
+      --shape-lg: 16px;
+      --shape-xl: 28px;
+      --container: 1160px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    body {
+      font-family: Roboto, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Noto Sans", sans-serif;
+      color: var(--on-surface-variant);
+      background: var(--surface);
+      line-height: 1.65;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+      background: rgba(182, 196, 255, .32);
+      color: var(--on-surface);
+    }
+
+    .container {
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(1rem, 4vw, 2rem);
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--on-surface);
+      line-height: 1.18;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: clamp(2.75rem, 7vw, 4rem);
+      letter-spacing: -.015em;
+    }
+
+    h2 {
+      font-size: clamp(1.7rem, 3.6vw, 2.35rem);
+      letter-spacing: -.01em;
+    }
+
+    h3 {
+      font-size: 1.08rem;
+      font-weight: 500;
+      letter-spacing: .01em;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding-block: clamp(3.5rem, 8vw, 6rem);
+      scroll-margin-top: 84px;
+    }
+
+    section[id] {
+      scroll-margin-top: 84px;
+    }
+
+    .accent-text {
+      color: var(--primary);
+    }
+
+    /* Reveal animation (only when JS is available) */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity .7s ease, transform .7s ease;
+    }
+
+    .js .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* ============ Buttons (M3 filled / outlined) ============ */
+    .btn {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .72rem 1.5rem;
+      border-radius: 100px;
+      font-weight: 500;
+      font-size: .95rem;
+      letter-spacing: .01em;
+      line-height: 1.2;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: box-shadow .2s ease, background .2s ease, transform .2s ease;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:focus-visible {
+      outline: 3px solid rgba(182, 196, 255, .45);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .btn-primary:hover {
+      box-shadow: var(--shadow-1);
+      background: #c3cfff;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--primary);
+      border-color: var(--outline);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(182, 196, 255, .1);
+      box-shadow: var(--shadow-1);
+    }
+
+    .btn-sm {
+      padding: .5rem 1.1rem;
+      font-size: .88rem;
+    }
+
+    .btn-lg {
+      padding: .9rem 1.8rem;
+      font-size: 1rem;
+    }
+
+    .btn .arr {
+      transition: transform .2s ease;
+    }
+
+    .btn:hover .arr {
+      transform: translateX(3px);
+    }
+
+    /* Material ripple */
+    .ripple {
+      position: absolute;
+      border-radius: 50%;
+      background: currentColor;
+      opacity: .16;
+      transform: scale(0);
+      pointer-events: none;
+      animation: md-ripple .55s ease-out forwards;
+    }
+
+    @keyframes md-ripple {
+      to {
+        transform: scale(1);
+        opacity: 0;
+      }
+    }
+
+    /* ============ Top app bar ============ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(18, 19, 24, .88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid transparent;
+      transition: border-color .25s ease, background .25s ease, box-shadow .25s ease;
+    }
+
+    .site-header.scrolled {
+      background: rgba(30, 31, 38, .94);
+      border-bottom-color: var(--outline-variant);
+      box-shadow: var(--shadow-1);
+    }
+
+    .nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .6rem;
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: 1.2rem;
+      letter-spacing: -.01em;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--shape-sm);
+      flex: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: .3rem;
+    }
+
+    .nav-links a {
+      color: var(--on-surface-variant);
+      font-weight: 500;
+      font-size: .92rem;
+      letter-spacing: .01em;
+      padding: .5rem .9rem;
+      border-radius: 100px;
+    }
+
+    .nav-links a:hover {
+      color: var(--on-surface);
+      background: rgba(182, 196, 255, .1);
+      text-decoration: none;
+    }
+
+    .nav-cta {
+      margin-left: .6rem;
+    }
+
+    .nav-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 100px;
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      cursor: pointer;
+    }
+
+    .nav-toggle:focus-visible {
+      outline: 3px solid rgba(182, 196, 255, .45);
+    }
+
+    .nav-toggle svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--on-surface);
+    }
+
+    .nav-toggle .icon-close {
+      display: none;
+    }
+
+    .nav-toggle[aria-expanded="true"] .icon-menu {
+      display: none;
+    }
+
+    .nav-toggle[aria-expanded="true"] .icon-close {
+      display: block;
+    }
+
+    @media (max-width: 899px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 64px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: .2rem;
+        background: var(--surface-container);
+        border-bottom: 1px solid var(--outline-variant);
+        padding: .8rem clamp(1rem, 4vw, 2rem) 1.2rem;
+        box-shadow: var(--shadow-3);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: .75rem .95rem;
+        font-size: 1rem;
+        border-radius: var(--shape-md);
+      }
+
+      .nav-cta {
+        margin: .4rem 0 0;
+      }
+
+      .nav-cta .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    /* ============ Hero ============ */
+    .hero {
+      position: relative;
+      padding-block: clamp(3rem, 7vw, 5.5rem) clamp(3.5rem, 8vw, 6.5rem);
+      overflow: clip;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+    }
+
+    @media (max-width: 899px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: .55rem;
+      font-size: .78rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: rgba(182, 196, 255, .1);
+      border: 1px solid var(--outline-variant);
+      padding: .45rem 1rem;
+      border-radius: var(--shape-sm);
+      margin-bottom: 1.4rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--primary);
+    }
+
+    .hero p.lede {
+      font-size: clamp(1.02rem, 1.8vw, 1.18rem);
+      color: var(--on-surface-variant);
+      max-width: 34rem;
+      margin-top: 1.3rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .9rem;
+      margin-top: 2rem;
+    }
+
+    .hero-meta {
+      margin-top: 1.6rem;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .hero-meta strong {
+      color: var(--on-surface);
+      font-weight: 500;
+    }
+
+    /* Hero product mock */
+    .hero-visual {
+      position: relative;
+    }
+
+    .mock-window {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-lg);
+      box-shadow: var(--shadow-3);
+      overflow: hidden;
+    }
+
+    .mock-bar {
+      display: flex;
+      align-items: center;
+      gap: .45rem;
+      padding: .8rem 1rem;
+      border-bottom: 1px solid var(--outline-variant);
+      background: var(--surface-low);
+    }
+
+    .mock-bar .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--outline-variant);
+    }
+
+    .mock-url {
+      margin-left: .5rem;
+      font-size: .74rem;
+      color: var(--muted);
+      background: var(--surface-high);
+      border: 1px solid var(--outline-variant);
+      border-radius: 100px;
+      padding: .18rem .75rem;
+    }
+
+    .mock-body {
+      padding: 1rem;
+      display: grid;
+      gap: .8rem;
+    }
+
+    .mock-search {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: .6rem;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: .6rem .9rem;
+      color: var(--muted);
+      font-size: .85rem;
+      background: var(--surface-low);
+    }
+
+    .mock-search .go {
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 500;
+      font-size: .76rem;
+      padding: .32rem .8rem;
+      border-radius: 100px;
+    }
+
+    .mock-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .45rem;
+    }
+
+    .mock-chips span {
+      font-size: .72rem;
+      font-weight: 500;
+      color: var(--primary);
+      background: rgba(182, 196, 255, .1);
+      border-radius: var(--shape-sm);
+      padding: .28rem .7rem;
+    }
+
+    .mock-row {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: .6rem .8rem;
+      background: var(--surface-low);
+    }
+
+    .mock-ico {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--shape-sm);
+      display: grid;
+      place-items: center;
+      font-size: 1rem;
+      flex: none;
+    }
+
+    .i-1 {
+      background: rgba(182, 196, 255, .14);
+    }
+
+    .i-2 {
+      background: rgba(255, 184, 112, .16);
+    }
+
+    .i-3 {
+      background: rgba(201, 162, 255, .16);
+    }
+
+    .i-4 {
+      background: rgba(134, 213, 200, .16);
+    }
+
+    .mock-row b {
+      display: block;
+      color: var(--on-surface);
+      font-size: .86rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .mock-row small {
+      color: var(--muted);
+      font-size: .74rem;
+    }
+
+    .mock-row .tag {
+      margin-left: auto;
+      font-size: .68rem;
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      background: transparent;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-sm);
+      padding: .2rem .55rem;
+      flex: none;
+    }
+
+    .float-badges {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .float-badge {
+      position: absolute;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      background: var(--surface-highest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 100px;
+      box-shadow: var(--shadow-2);
+      padding: .5rem .95rem;
+      font-size: .8rem;
+      font-weight: 500;
+      color: var(--on-surface);
+    }
+
+    .fb-1 {
+      top: -16px;
+      right: -8px;
+    }
+
+    .fb-2 {
+      bottom: -16px;
+      left: -8px;
+    }
+
+    .float-badge .emo {
+      font-size: 1rem;
+    }
+
+    @media (max-width: 899px) {
+      .float-badges {
+        position: static;
+        inset: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: .6rem;
+        margin-top: 1.1rem;
+        justify-content: center;
+      }
+
+      .float-badge {
+        position: static;
+      }
+    }
+
+    /* ============ Strip: resource types ============ */
+    .strip {
+      background: var(--surface-low);
+      border-block: 1px solid var(--outline-variant);
+      padding-block: 1.6rem;
+    }
+
+    .strip-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem .8rem;
+    }
+
+    .strip-label {
+      font-size: .8rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-right: .4rem;
+    }
+
+    .strip-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-sm);
+      padding: .4rem .95rem;
+      font-size: .88rem;
+      font-weight: 500;
+      color: var(--on-surface);
+    }
+
+    /* ============ Section headers ============ */
+    .sec-head {
+      max-width: 44rem;
+      margin-bottom: clamp(2rem, 4vw, 3.2rem);
+    }
+
+    .sec-head.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: .78rem;
+      font-weight: 500;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--primary);
+      margin-bottom: .8rem;
+    }
+
+    .sec-head p {
+      margin-top: .9rem;
+      font-size: 1.02rem;
+    }
+
+    /* ============ Features (M3 elevated cards) ============ */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+    }
+
+    @media (max-width: 1099px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 619px) {
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .feature-card {
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: 1.7rem 1.5rem;
+      box-shadow: var(--shadow-1);
+      transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-2);
+      background: var(--surface-container);
+    }
+
+    .feature-ico {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--shape-md);
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.1rem;
+      background: rgba(182, 196, 255, .12);
+      color: var(--primary);
+    }
+
+    .feature-ico svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .feature-card p {
+      margin-top: .6rem;
+      font-size: .95rem;
+      flex: 1;
+    }
+
+    .feature-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .35rem;
+      margin-top: 1.1rem;
+      font-weight: 500;
+      font-size: .92rem;
+    }
+
+    .feature-link .arr {
+      transition: transform .18s ease;
+    }
+
+    .feature-link:hover .arr {
+      transform: translateX(3px);
+    }
+
+    /* ============ Discovery / filters ============ */
+    .discovery {
+      background: var(--surface-low);
+      border-block: 1px solid var(--outline-variant);
+    }
+
+    .discovery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (max-width: 899px) {
+      .discovery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .filter-panel {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-1);
+    }
+
+    .filter-title {
+      font-size: .8rem;
+      font-weight: 500;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+    }
+
+    .filter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+    }
+
+    .filter-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-sm);
+      padding: .5rem 1rem;
+      font-size: .9rem;
+      font-weight: 500;
+      color: var(--on-surface);
+    }
+
+    .filter-chip svg {
+      width: 14px;
+      height: 14px;
+      stroke: var(--primary);
+    }
+
+    .filter-note {
+      margin-top: 1.1rem;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+
+    .check-list {
+      list-style: none;
+      margin-top: 1.4rem;
+      display: grid;
+      gap: .8rem;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: .7rem;
+      align-items: flex-start;
+    }
+
+    .check-list .tick {
+      flex: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      margin-top: .15rem;
+      background: rgba(182, 196, 255, .14);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-size: .72rem;
+      font-weight: 700;
+    }
+
+    .check-list b {
+      color: var(--on-surface);
+      font-weight: 500;
+    }
+
+    /* ============ Split sections (scholarships / groups) ============ */
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(2rem, 5vw, 4rem);
+      align-items: center;
+    }
+
+    @media (max-width: 899px) {
+      .split {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .split.reverse .split-visual {
+      order: 2;
+    }
+
+    @media (max-width: 899px) {
+      .split.reverse .split-visual {
+        order: 0;
+      }
+    }
+
+    .split-visual {
+      min-width: 0;
+    }
+
+    .sch-card {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-lg);
+      box-shadow: var(--shadow-2);
+      padding: 1.4rem;
+    }
+
+    .sch-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .55rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .sch-filters span {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .8rem;
+      font-weight: 500;
+      color: var(--on-surface-variant);
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-sm);
+      padding: .42rem .85rem;
+    }
+
+    .sch-row {
+      display: flex;
+      align-items: center;
+      gap: .8rem;
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: .75rem .9rem;
+      background: var(--surface-low);
+    }
+
+    .sch-row+.sch-row {
+      margin-top: .6rem;
+    }
+
+    .sch-row .cap {
+      width: 38px;
+      height: 38px;
+      border-radius: var(--shape-sm);
+      display: grid;
+      place-items: center;
+      font-size: 1.05rem;
+      flex: none;
+    }
+
+    .c-1 {
+      background: rgba(182, 196, 255, .14);
+    }
+
+    .c-2 {
+      background: rgba(255, 184, 112, .16);
+    }
+
+    .c-3 {
+      background: rgba(134, 213, 200, .16);
+    }
+
+    .sch-row b {
+      display: block;
+      color: var(--on-surface);
+      font-size: .88rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .sch-row small {
+      color: var(--muted);
+      font-size: .74rem;
+    }
+
+    .sch-row .dl {
+      margin-left: auto;
+      font-size: .7rem;
+      font-weight: 500;
+      border-radius: 100px;
+      padding: .25rem .6rem;
+      flex: none;
+    }
+
+    .dl-soon {
+      background: rgba(255, 184, 112, .16);
+      color: var(--amber);
+    }
+
+    .dl-open {
+      background: rgba(182, 196, 255, .14);
+      color: var(--primary);
+    }
+
+    .dl-any {
+      background: rgba(134, 213, 200, .16);
+      color: var(--teal);
+    }
+
+    .sch-sample {
+      margin-top: .8rem;
+      font-size: .74rem;
+      color: var(--muted);
+      text-align: right;
+    }
+
+    .grp-card {
+      background: var(--surface-container);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-lg);
+      box-shadow: var(--shadow-2);
+      padding: 1.5rem;
+    }
+
+    .grp-head {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+      margin-bottom: 1rem;
+    }
+
+    .avatar-stack {
+      display: flex;
+    }
+
+    .avatar-stack .av {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: .72rem;
+      font-weight: 700;
+      border: 2px solid var(--surface-container);
+      margin-left: -9px;
+    }
+
+    .avatar-stack .av:first-child {
+      margin-left: 0;
+    }
+
+    .av-1 {
+      background: #5c63d8;
+    }
+
+    .av-2 {
+      background: #8250c8;
+    }
+
+    .av-3 {
+      background: #1f7a71;
+    }
+
+    .av-4 {
+      background: #b35c00;
+    }
+
+    .grp-head b {
+      color: var(--on-surface);
+      font-size: .95rem;
+      display: block;
+      line-height: 1.3;
+      font-weight: 500;
+    }
+
+    .grp-head small {
+      color: var(--muted);
+      font-size: .78rem;
+    }
+
+    .grp-line {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: .6rem .85rem;
+      font-size: .85rem;
+      color: var(--on-surface-variant);
+    }
+
+    .grp-line+.grp-line {
+      margin-top: .55rem;
+    }
+
+    .grp-line .emo {
+      font-size: .95rem;
+    }
+
+    .bullet-list {
+      list-style: none;
+      margin-top: 1.4rem;
+      display: grid;
+      gap: .8rem;
+    }
+
+    .bullet-list li {
+      display: flex;
+      gap: .7rem;
+      align-items: flex-start;
+      font-size: .98rem;
+    }
+
+    .bullet-list .dot-ico {
+      flex: none;
+      width: 22px;
+      height: 22px;
+      margin-top: .15rem;
+      border-radius: 50%;
+      background: rgba(182, 196, 255, .14);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-size: .72rem;
+      font-weight: 700;
+    }
+
+    .bullet-list b {
+      color: var(--on-surface);
+      font-weight: 500;
+    }
+
+    /* ============ How it works ============ */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.2rem;
+      counter-reset: step;
+    }
+
+    @media (max-width: 1099px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 619px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .step {
+      position: relative;
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      padding: 1.6rem 1.4rem;
+      box-shadow: var(--shadow-1);
+    }
+
+    .step::before {
+      counter-increment: step;
+      content: counter(step);
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      font-weight: 700;
+      font-size: 1.02rem;
+      margin-bottom: 1rem;
+    }
+
+    .step p {
+      margin-top: .55rem;
+      font-size: .93rem;
+    }
+
+    /* ============ FAQ ============ */
+    .faq-wrap {
+      max-width: 46rem;
+      margin-inline: auto;
+      display: grid;
+      gap: .8rem;
+    }
+
+    details {
+      background: var(--surface-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: var(--shape-md);
+      overflow: hidden;
+    }
+
+    details[open] {
+      border-color: rgba(182, 196, 255, .5);
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.05rem 1.3rem;
+      font-weight: 500;
+      color: var(--on-surface);
+      font-size: 1rem;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary:focus-visible {
+      outline: 3px solid rgba(182, 196, 255, .45);
+      outline-offset: -3px;
+    }
+
+    .faq-x {
+      flex: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(182, 196, 255, .14);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      transition: transform .2s ease;
+    }
+
+    details[open] .faq-x {
+      transform: rotate(45deg);
+    }
+
+    .faq-a {
+      padding: 0 1.3rem 1.15rem;
+      color: var(--on-surface-variant);
+      font-size: .95rem;
+    }
+
+    /* ============ CTA band (M3 primary container) ============ */
+    .cta-band {
+      background: var(--primary-container);
+      border-radius: var(--shape-xl);
+      color: var(--on-primary-container);
+      text-align: center;
+      padding: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 5vw, 4rem);
+      box-shadow: var(--shadow-2);
+    }
+
+    .cta-band h2 {
+      color: var(--on-primary-container);
+    }
+
+    .cta-band p {
+      color: rgba(221, 225, 255, .85);
+      max-width: 34rem;
+      margin: 1rem auto 0;
+      font-size: 1.02rem;
+    }
+
+    .cta-band .hero-ctas {
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .btn-white {
+      background: var(--inverse-surface);
+      color: var(--inverse-on-surface);
+      box-shadow: var(--shadow-1);
+    }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--on-primary-container);
+      border-color: rgba(221, 225, 255, .55);
+    }
+
+    .btn-outline-white:hover {
+      background: rgba(221, 225, 255, .12);
+    }
+
+    /* ============ Footer ============ */
+    .site-footer {
+      background: #0d0e12;
+      color: var(--muted);
+      border-top: 1px solid var(--outline-variant);
+      padding-block: 3.5rem 1.6rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    @media (max-width: 719px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .footer-brand .brand {
+      color: var(--on-surface);
+    }
+
+    .footer-brand p {
+      margin-top: 1rem;
+      font-size: .92rem;
+      max-width: 24rem;
+    }
+
+    .footer-col h3 {
+      color: var(--on-surface);
+      font-size: .8rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: grid;
+      gap: .55rem;
+    }
+
+    .footer-col a {
+      color: var(--muted);
+      font-size: .92rem;
+    }
+
+    .footer-col a:hover {
+      color: var(--on-surface);
+    }
+
+    .footer-bottom {
+      margin-top: 2.8rem;
+      padding-top: 1.4rem;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      align-items: center;
+      justify-content: space-between;
+      font-size: .84rem;
+    }
+
+    .footer-bottom a {
+      color: var(--muted);
+    }
+
+    /* ============ Skip link ============ */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      z-index: 100;
+      background: var(--primary);
+      color: var(--on-primary);
+      padding: .7rem 1.2rem;
+      border-radius: 0 0 var(--shape-sm) 0;
+      font-weight: 500;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+  </style>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="#top" aria-label="Eduoral — home">
+        <img src="eduoral.svg" style="width: 40px; height: 40px;" alt="">
+        Eduoral
+      </a>
+
+      <nav class="nav-links" id="nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#discovery">Discovery</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <span class="nav-cta"><a class="btn btn-primary btn-sm" style="color: black;" href="https://www.eduoral.app/"
+            rel="noopener">Get
+            started</a></span>
+      </nav>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
+        <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"
+          aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Materials · Scholarships · Groups</span>
+          <h1>Learning resources, <span class="accent-text">shared.</span></h1>
+          <p class="lede">Eduoral brings study materials, scholarship opportunities, and study groups together in one
+            place — organized by institution, program, and course, so you can find exactly what your studies need.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="https://www.eduoral.app/resources" rel="noopener">Explore learning
+              materials <span class="arr">→</span></a>
+            <a class="btn btn-ghost btn-lg" href="https://www.eduoral.app/" rel="noopener">Browse categories</a>
+          </div>
+          <p class="hero-meta"><strong>Lecture notes · Past papers · Books · Lab manuals · Study guides</strong> —
+            shared by learners, for learners.</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="mock-url">eduoral.app/resources</span>
+            </div>
+            <div class="mock-body">
+              <div class="mock-search"><span>⌕&nbsp; Search notes, papers, books…</span><span class="go">Search</span>
+              </div>
+              <div class="mock-chips"><span>University</span><span>Degree
+                  program</span><span>Course</span><span>Semester</span></div>
+              <div class="mock-row"><span class="mock-ico i-1">📄</span><span><b>Past papers</b><small>Final exam
+                    collection</small></span><span class="tag">PDF</span></div>
+              <div class="mock-row"><span class="mock-ico i-2">📓</span><span><b>Lecture notes</b><small>Full-semester
+                    set</small></span><span class="tag">Notes</span></div>
+              <div class="mock-row"><span class="mock-ico i-3">📘</span><span><b>Study guide</b><small>Summaries &amp;
+                    key formulas</small></span><span class="tag">Guide</span></div>
+              <div class="mock-row"><span class="mock-ico i-4">🧪</span><span><b>Lab manual</b><small>Experiments &amp;
+                    templates</small></span><span class="tag">Lab</span></div>
+            </div>
+          </div>
+          <div class="float-badges">
+            <span class="float-badge fb-1"><span class="emo">🎓</span> Scholarships</span>
+            <span class="float-badge fb-2"><span class="emo">👥</span> Study groups</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STRIP ================= -->
+    <div class="strip" role="presentation">
+      <div class="container strip-row">
+        <span class="strip-label">Find</span>
+        <span class="strip-chip">📄 Lecture notes</span>
+        <span class="strip-chip">📝 Past papers</span>
+        <span class="strip-chip">📚 Books</span>
+        <span class="strip-chip">🧪 Lab manuals</span>
+        <span class="strip-chip">🗂️ Study guides</span>
+        <span class="strip-chip">✅ Assignments</span>
+      </div>
+    </div>
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="kicker">Features</span>
+          <h2>Everything you need, in one place</h2>
+          <p>Four building blocks of a smarter study routine — connected, searchable, and organized around the way
+            degrees actually work.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <span class="feature-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z" />
+                <path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z" />
+              </svg>
+            </span>
+            <h3>Learning resources</h3>
+            <p>Notes, papers, books, and assignments with recent activity. Search the shared library and find materials
+              uploaded by learners like you.</p>
+            <a class="feature-link" href="https://www.eduoral.app/resources" rel="noopener">Explore resources <span
+                class="arr">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 10L12 5 2 10l10 5 10-5z" />
+                <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" />
+                <path d="M22 10v6" />
+              </svg></span>
+            <h3>Scholarships</h3>
+            <p>Discover scholarships, fellowships, and funded academic opportunities. Filter by country, degree level,
+              and funding type — sorted by deadline.</p>
+            <a class="feature-link" href="https://www.eduoral.app/scholarships" rel="noopener">Browse scholarships <span
+                class="arr">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg></span>
+            <h3>Study groups</h3>
+            <p>Find people to learn with. Join groups around your courses, compare notes, and keep each other
+              accountable through exam season.</p>
+            <a class="feature-link" href="https://www.eduoral.app/groups" rel="noopener">Join a group <span
+                class="arr">→</span></a>
+          </article>
+
+          <article class="feature-card reveal">
+            <span class="feature-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M16.2 7.8l-2 6.3-6.4 2.1 2-6.3z" />
+              </svg></span>
+            <h3>Directory Explorer</h3>
+            <p>Browse resources by institution, program, course, and more. Follow the structure of your degree straight
+              to the right materials.</p>
+            <a class="feature-link" href="https://www.eduoral.app/" rel="noopener">Open the directory <span
+                class="arr">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DISCOVERY ================= -->
+    <section id="discovery" class="discovery">
+      <div class="container discovery-grid">
+        <div class="reveal">
+          <span class="kicker">Discovery</span>
+          <h2>Search that understands academic structure</h2>
+          <p>Every upload on Eduoral is organized along the dimensions that matter to a student — not just a filename.
+            Combine filters with advanced search and sorting (newest first) to zero in on the exact material for your
+            syllabus.</p>
+          <ul class="check-list">
+            <li><span class="tick">✓</span><span><b>Browse by institution</b> — follow your university, department, and
+                program down to the course.</span></li>
+            <li><span class="tick">✓</span><span><b>Filter by semester and year</b> — match the materials to the version
+                of the course you take.</span></li>
+            <li><span class="tick">✓</span><span><b>Follow tags and uploaders</b> — track what learners have been
+                viewing, saving, and sharing this month.</span></li>
+          </ul>
+        </div>
+        <div class="split-visual reveal" aria-hidden="true">
+          <div class="filter-panel">
+            <div class="filter-title">Narrow by</div>
+            <div class="filter-chips">
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Degree program</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Subject</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Course</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> University</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Department</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Semester</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Academic year</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Tag</span>
+              <span class="filter-chip"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round">
+                  <path d="M6 9l6 6 6-6" />
+                </svg> Uploader</span>
+            </div>
+            <p class="filter-note">+ advanced filters, sorting (newest first), and full-text search across the library.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SCHOLARSHIPS ================= -->
+    <section id="scholarships">
+      <div class="container split">
+        <div class="reveal">
+          <span class="kicker">Scholarships</span>
+          <h2>Funding opportunities, without the scavenger hunt</h2>
+          <p>Scholarships, fellowships, and funded academic opportunities — all in one searchable list. Filter by
+            country, degree level, and funding type, and sort by deadline so nothing slips through.</p>
+          <ul class="bullet-list">
+            <li><span class="dot-ico">✓</span><span><b>Search by country</b> — see what is open where you study or want
+                to study.</span></li>
+            <li><span class="dot-ico">✓</span><span><b>Match your degree level</b> — from undergraduate to doctoral
+                programs.</span></li>
+            <li><span class="dot-ico">✓</span><span><b>Sort by deadline</b> — plan applications before the closing dates
+                pass.</span></li>
+          </ul>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://www.eduoral.app/scholarships" rel="noopener">Browse scholarships
+              <span class="arr">→</span></a>
+          </div>
+        </div>
+        <div class="split-visual reveal" aria-hidden="true">
+          <div class="sch-card">
+            <div class="sch-filters">
+              <span>🌍 Country</span>
+              <span>🎓 Degree level</span>
+              <span>💰 Funding type</span>
+              <span>⏳ Deadline</span>
+            </div>
+            <div class="sch-row"><span class="cap c-1">🎓</span><span><b>Graduate fellowship</b><small>Master's · Fully
+                  funded</small></span><span class="dl dl-soon">Closing soon</span></div>
+            <div class="sch-row"><span class="cap c-2">🌍</span><span><b>Study-abroad
+                  scholarship</b><small>Undergraduate · Partial</small></span><span class="dl dl-open">Open</span></div>
+            <div class="sch-row"><span class="cap c-3">🔬</span><span><b>Research grant</b><small>PhD · Monthly
+                  stipend</small></span><span class="dl dl-any">Rolling</span></div>
+            <p class="sch-sample">Illustrative preview</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GROUPS ================= -->
+    <section id="groups" style="padding-top:0">
+      <div class="container split reverse">
+        <div class="reveal">
+          <span class="kicker">Study groups</span>
+          <h2>Never study alone</h2>
+          <p>Courses are easier with people in them. Eduoral study groups connect you with learners around the same
+            classes and programs — so you can compare notes, split the reading, and walk into exams prepared.</p>
+          <ul class="bullet-list">
+            <li><span class="dot-ico">✓</span><span><b>Find people to learn with</b> — groups built around shared
+                courses and programs.</span></li>
+            <li><span class="dot-ico">✓</span><span><b>Prepare together</b> — swap notes, quiz each other, and share
+                past papers.</span></li>
+            <li><span class="dot-ico">✓</span><span><b>Stay in the loop</b> — see what learners have been viewing,
+                saving, and sharing this month.</span></li>
+          </ul>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://www.eduoral.app/groups" rel="noopener">Explore study groups <span
+                class="arr">→</span></a>
+          </div>
+        </div>
+        <div class="split-visual reveal" aria-hidden="true">
+          <div class="grp-card">
+            <div class="grp-head">
+              <div class="avatar-stack">
+                <span class="av av-1">AK</span><span class="av av-2">JM</span><span class="av av-3">LT</span><span
+                  class="av av-4">SR</span>
+              </div>
+              <div><b>Exam prep group</b><small>Same course · shared notes</small></div>
+            </div>
+            <div class="grp-line"><span class="emo">📝</span> Swapped summaries for weeks 1–6</div>
+            <div class="grp-line"><span class="emo">📄</span> Shared a past paper for the midterm</div>
+            <div class="grp-line"><span class="emo">📅</span> Weekly review session before finals</div>
+            <p class="sch-sample">Illustrative preview</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how" class="discovery">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="kicker">How it works</span>
+          <h2>From search to study session in minutes</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step reveal">
+            <h3>Create your account</h3>
+            <p>Sign up on Eduoral to unlock saving, sharing, and study groups.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Discover resources</h3>
+            <p>Search the library of notes, papers, books, and guides — or check what has been trending this month.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Narrow it down</h3>
+            <p>Filter by institution, program, course, semester, and more until the materials match your syllabus.</p>
+          </div>
+          <div class="step reveal">
+            <h3>Learn with others</h3>
+            <p>Join a study group, track scholarship deadlines, and share your own materials back.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq">
+      <div class="container">
+        <div class="sec-head center reveal">
+          <span class="kicker">FAQ</span>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq-wrap reveal">
+          <details>
+            <summary>What is Eduoral? <span class="faq-x">+</span></summary>
+            <p class="faq-a">Eduoral is a learning-resource sharing platform for students. It brings together study
+              materials, scholarship opportunities, and study groups, and organizes everything by institution, program,
+              and course.</p>
+          </details>
+          <details>
+            <summary>What kinds of learning materials can I find on Eduoral? <span class="faq-x">+</span></summary>
+            <p class="faq-a">You can find lecture notes, past papers, books, lab manuals, study guides, and assignments,
+              organized with filters such as degree program, subject, course, university, department, semester, academic
+              year, tag, and uploader.</p>
+          </details>
+          <details>
+            <summary>How do I find materials for my exact course? <span class="faq-x">+</span></summary>
+            <p class="faq-a">Use the Directory Explorer to browse by institution, program, and course, or search the
+              resource library and narrow the results with advanced filters and sorting (newest first).</p>
+          </details>
+          <details>
+            <summary>Can Eduoral help me find scholarships? <span class="faq-x">+</span></summary>
+            <p class="faq-a">Yes. Eduoral lists scholarships, fellowships, and funded academic opportunities, searchable
+              by country, degree level, and funding type, with sorting by deadline.</p>
+          </details>
+          <details>
+            <summary>What are study groups on Eduoral? <span class="faq-x">+</span></summary>
+            <p class="faq-a">Study groups connect you with people to learn with — learners around the same courses and
+              programs — so you can compare notes, prepare for exams, and keep each other on track.</p>
+          </details>
+          <details>
+            <summary>Do I need an account to use Eduoral? <span class="faq-x">+</span></summary>
+            <p class="faq-a">You can browse Eduoral without signing in. Creating an account lets you get the most out of
+              the platform — saving materials, joining study groups, and sharing your own resources.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section aria-label="Call to action">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2>Ready to dive in?</h2>
+          <p>Join Eduoral and start finding notes, papers, scholarships, and study partners in minutes.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-white btn-lg" href="https://www.eduoral.app/" rel="noopener">Get started on Eduoral <span
+                class="arr">→</span></a>
+            <a class="btn btn-outline-white btn-lg" href="https://www.eduoral.app/resources" rel="noopener">Explore
+              resources</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Eduoral — back to top">
+            <img src="eduoral.svg" style="width: 40px; height: 40px;" alt="">
+            Eduoral
+          </a>
+          <p>Learning resources, shared. Eduoral is where students find study materials, scholarship opportunities, and
+            people to learn with.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="https://www.eduoral.app/" rel="noopener">Home</a></li>
+            <li><a href="https://www.eduoral.app/resources" rel="noopener">Resources</a></li>
+            <li><a href="https://www.eduoral.app/scholarships" rel="noopener">Scholarships</a></li>
+            <li><a href="https://www.eduoral.app/groups" rel="noopener">Study groups</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Discover</h3>
+          <ul>
+            <li><a href="https://www.eduoral.app/" rel="noopener">Browse categories</a></li>
+            <li><a href="https://www.eduoral.app/" rel="noopener">Directory Explorer</a></li>
+            <li><a href="https://www.eduoral.app/" rel="noopener">Help Center</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Eduoral · Learning resources and community</span>
+        <a href="https://www.eduoral.app/" rel="noopener">eduoral.app</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // Mobile navigation
+      var toggle = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('nav');
+      toggle.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+        toggle.setAttribute('aria-label', open ? 'Close menu' : 'Toggle menu');
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.closest('a')) {
+          nav.classList.remove('open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Toggle menu');
+        }
+      });
+
+      // Header shadow on scroll
+      var header = document.querySelector('.site-header');
+      var onScroll = function () { header.classList.toggle('scrolled', window.scrollY > 8); };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      // Reveal-on-scroll
+      var reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        reveals.forEach(function (el) { io.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('in'); });
+      }
+
+      // Material ripple on buttons
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.querySelectorAll('.btn').forEach(function (btn) {
+          btn.addEventListener('pointerdown', function (e) {
+            var rect = btn.getBoundingClientRect();
+            var d = Math.max(rect.width, rect.height) * 2;
+            var r = document.createElement('span');
+            r.className = 'ripple';
+            r.style.width = r.style.height = d + 'px';
+            r.style.left = (e.clientX - rect.left - d / 2) + 'px';
+            r.style.top = (e.clientY - rect.top - d / 2) + 'px';
+            btn.appendChild(r);
+            setTimeout(function () { r.remove(); }, 600);
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+
+</html>
